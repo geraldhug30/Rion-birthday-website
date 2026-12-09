@@ -1,0 +1,1954 @@
+{
+  "generatedAt": "2026-12-09T01:56:46.012Z",
+  "total": 194,
+  "counts": {
+    "all": 194,
+    "rion": 23,
+    "venue": 26,
+    "party": 59,
+    "traditions": 47,
+    "guests": 39
+  },
+  "photos": [
+    {
+      "id": "rion-1",
+      "filename": "1.JPG",
+      "category": "rion",
+      "src": "/photos/rion/1.JPG",
+      "width": 6149,
+      "height": 4099,
+      "alt": "Rion picture 1 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Rion picture 1 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "rion-2",
+      "filename": "2.JPG",
+      "category": "rion",
+      "src": "/photos/rion/2.JPG",
+      "width": 6171,
+      "height": 4114,
+      "alt": "Rion picture 2 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Rion picture 2 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "rion-3",
+      "filename": "3.JPG",
+      "category": "rion",
+      "src": "/photos/rion/3.JPG",
+      "width": 6222,
+      "height": 4148,
+      "alt": "Rion picture 3 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Rion picture 3 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "rion-4",
+      "filename": "4.JPG",
+      "category": "rion",
+      "src": "/photos/rion/4.JPG",
+      "width": 6113,
+      "height": 4075,
+      "alt": "Rion picture 4 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Rion picture 4 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "rion-5",
+      "filename": "5.JPG",
+      "category": "rion",
+      "src": "/photos/rion/5.JPG",
+      "width": 5581,
+      "height": 3721,
+      "alt": "Rion picture 5 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Rion picture 5 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "rion-6",
+      "filename": "6.JPG",
+      "category": "rion",
+      "src": "/photos/rion/6.JPG",
+      "width": 6149,
+      "height": 4099,
+      "alt": "Rion picture 6 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Rion picture 6 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "rion-7",
+      "filename": "7.JPG",
+      "category": "rion",
+      "src": "/photos/rion/7.JPG",
+      "width": 3939,
+      "height": 5909,
+      "alt": "Rion picture 7 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Rion picture 7 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "rion-8",
+      "filename": "8.JPG",
+      "category": "rion",
+      "src": "/photos/rion/8.JPG",
+      "width": 2592,
+      "height": 3888,
+      "alt": "Rion picture 8 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Rion picture 8 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "rion-9",
+      "filename": "9.JPG",
+      "category": "rion",
+      "src": "/photos/rion/9.JPG",
+      "width": 6158,
+      "height": 4105,
+      "alt": "Rion picture 9 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Rion picture 9 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "rion-10",
+      "filename": "10.JPG",
+      "category": "rion",
+      "src": "/photos/rion/10.JPG",
+      "width": 3859,
+      "height": 2573,
+      "alt": "Rion picture 10 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Rion picture 10 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "rion-11",
+      "filename": "11.JPG",
+      "category": "rion",
+      "src": "/photos/rion/11.JPG",
+      "width": 6217,
+      "height": 4145,
+      "alt": "Rion picture 11 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Rion picture 11 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "rion-12",
+      "filename": "12.JPG",
+      "category": "rion",
+      "src": "/photos/rion/12.JPG",
+      "width": 3815,
+      "height": 5722,
+      "alt": "Rion picture 12 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Rion picture 12 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "rion-13",
+      "filename": "13.JPG",
+      "category": "rion",
+      "src": "/photos/rion/13.JPG",
+      "width": 6240,
+      "height": 4160,
+      "alt": "Rion picture 13 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Rion picture 13 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "rion-14",
+      "filename": "14.JPG",
+      "category": "rion",
+      "src": "/photos/rion/14.JPG",
+      "width": 6148,
+      "height": 4099,
+      "alt": "Rion picture 14 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Rion picture 14 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "rion-15",
+      "filename": "15.JPG",
+      "category": "rion",
+      "src": "/photos/rion/15.JPG",
+      "width": 3820,
+      "height": 5730,
+      "alt": "Rion picture 15 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Rion picture 15 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "rion-16",
+      "filename": "16.JPG",
+      "category": "rion",
+      "src": "/photos/rion/16.JPG",
+      "width": 3964,
+      "height": 5946,
+      "alt": "Rion picture 16 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Rion picture 16 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "rion-17",
+      "filename": "17.JPG",
+      "category": "rion",
+      "src": "/photos/rion/17.JPG",
+      "width": 4160,
+      "height": 6240,
+      "alt": "Rion picture 17 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Rion picture 17 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "rion-18",
+      "filename": "18.JPG",
+      "category": "rion",
+      "src": "/photos/rion/18.JPG",
+      "width": 4125,
+      "height": 6188,
+      "alt": "Rion picture 18 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Rion picture 18 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "rion-19",
+      "filename": "19.JPG",
+      "category": "rion",
+      "src": "/photos/rion/19.JPG",
+      "width": 6240,
+      "height": 4160,
+      "alt": "Rion picture 19 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Rion picture 19 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "rion-20",
+      "filename": "20.JPG",
+      "category": "rion",
+      "src": "/photos/rion/20.JPG",
+      "width": 6240,
+      "height": 4160,
+      "alt": "Rion picture 20 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Rion picture 20 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "rion-21",
+      "filename": "21.JPG",
+      "category": "rion",
+      "src": "/photos/rion/21.JPG",
+      "width": 3745,
+      "height": 2497,
+      "alt": "Rion picture 21 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Rion picture 21 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "rion-22",
+      "filename": "22.JPG",
+      "category": "rion",
+      "src": "/photos/rion/22.JPG",
+      "width": 3888,
+      "height": 2592,
+      "alt": "Rion picture 22 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Rion picture 22 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "rion-23",
+      "filename": "23.JPG",
+      "category": "rion",
+      "src": "/photos/rion/23.JPG",
+      "width": 6089,
+      "height": 4059,
+      "alt": "Rion picture 23 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Rion picture 23 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "venue-1",
+      "filename": "1.JPG",
+      "category": "venue",
+      "src": "/photos/venue/1.JPG",
+      "width": 5933,
+      "height": 3955,
+      "alt": "Venue picture 1 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Venue picture 1 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "venue-2",
+      "filename": "2.JPG",
+      "category": "venue",
+      "src": "/photos/venue/2.JPG",
+      "width": 6201,
+      "height": 4134,
+      "alt": "Venue picture 2 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Venue picture 2 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "venue-3",
+      "filename": "3.JPG",
+      "category": "venue",
+      "src": "/photos/venue/3.JPG",
+      "width": 6125,
+      "height": 4083,
+      "alt": "Venue picture 3 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Venue picture 3 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "venue-4",
+      "filename": "4.JPG",
+      "category": "venue",
+      "src": "/photos/venue/4.JPG",
+      "width": 6179,
+      "height": 4119,
+      "alt": "Venue picture 4 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Venue picture 4 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "venue-5",
+      "filename": "5.JPG",
+      "category": "venue",
+      "src": "/photos/venue/5.JPG",
+      "width": 6201,
+      "height": 4134,
+      "alt": "Venue picture 5 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Venue picture 5 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "venue-6",
+      "filename": "6.JPG",
+      "category": "venue",
+      "src": "/photos/venue/6.JPG",
+      "width": 6123,
+      "height": 4082,
+      "alt": "Venue picture 6 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Venue picture 6 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "venue-7",
+      "filename": "7.JPG",
+      "category": "venue",
+      "src": "/photos/venue/7.JPG",
+      "width": 3809,
+      "height": 2539,
+      "alt": "Venue picture 7 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Venue picture 7 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "venue-8",
+      "filename": "8.JPG",
+      "category": "venue",
+      "src": "/photos/venue/8.JPG",
+      "width": 6136,
+      "height": 4091,
+      "alt": "Venue picture 8 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Venue picture 8 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "venue-9",
+      "filename": "9.JPG",
+      "category": "venue",
+      "src": "/photos/venue/9.JPG",
+      "width": 6240,
+      "height": 4160,
+      "alt": "Venue picture 9 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Venue picture 9 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "venue-10",
+      "filename": "10.JPG",
+      "category": "venue",
+      "src": "/photos/venue/10.JPG",
+      "width": 6067,
+      "height": 4045,
+      "alt": "Venue picture 10 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Venue picture 10 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "venue-11",
+      "filename": "11.JPG",
+      "category": "venue",
+      "src": "/photos/venue/11.JPG",
+      "width": 3834,
+      "height": 2556,
+      "alt": "Venue picture 11 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Venue picture 11 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "venue-12",
+      "filename": "12.JPG",
+      "category": "venue",
+      "src": "/photos/venue/12.JPG",
+      "width": 6240,
+      "height": 4160,
+      "alt": "Venue picture 12 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Venue picture 12 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "venue-13",
+      "filename": "13.JPG",
+      "category": "venue",
+      "src": "/photos/venue/13.JPG",
+      "width": 5918,
+      "height": 3945,
+      "alt": "Venue picture 13 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Venue picture 13 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "venue-14",
+      "filename": "14.JPG",
+      "category": "venue",
+      "src": "/photos/venue/14.JPG",
+      "width": 3845,
+      "height": 2563,
+      "alt": "Venue picture 14 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Venue picture 14 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "venue-15",
+      "filename": "15.JPG",
+      "category": "venue",
+      "src": "/photos/venue/15.JPG",
+      "width": 6163,
+      "height": 4109,
+      "alt": "Venue picture 15 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Venue picture 15 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "venue-16",
+      "filename": "16.JPG",
+      "category": "venue",
+      "src": "/photos/venue/16.JPG",
+      "width": 6240,
+      "height": 4160,
+      "alt": "Venue picture 16 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Venue picture 16 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "venue-17",
+      "filename": "17.JPG",
+      "category": "venue",
+      "src": "/photos/venue/17.JPG",
+      "width": 6240,
+      "height": 4160,
+      "alt": "Venue picture 17 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Venue picture 17 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "venue-18",
+      "filename": "18.JPG",
+      "category": "venue",
+      "src": "/photos/venue/18.JPG",
+      "width": 4160,
+      "height": 6240,
+      "alt": "Venue picture 18 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Venue picture 18 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "venue-19",
+      "filename": "19.JPG",
+      "category": "venue",
+      "src": "/photos/venue/19.JPG",
+      "width": 3888,
+      "height": 2592,
+      "alt": "Venue picture 19 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Venue picture 19 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "venue-20",
+      "filename": "20.JPG",
+      "category": "venue",
+      "src": "/photos/venue/20.JPG",
+      "width": 6063,
+      "height": 4042,
+      "alt": "Venue picture 20 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Venue picture 20 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "venue-21",
+      "filename": "21.JPG",
+      "category": "venue",
+      "src": "/photos/venue/21.JPG",
+      "width": 6021,
+      "height": 4014,
+      "alt": "Venue picture 21 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Venue picture 21 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "venue-22",
+      "filename": "22.JPG",
+      "category": "venue",
+      "src": "/photos/venue/22.JPG",
+      "width": 5860,
+      "height": 3907,
+      "alt": "Venue picture 22 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Venue picture 22 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "venue-23",
+      "filename": "23.JPG",
+      "category": "venue",
+      "src": "/photos/venue/23.JPG",
+      "width": 6240,
+      "height": 4160,
+      "alt": "Venue picture 23 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Venue picture 23 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "venue-24",
+      "filename": "24.JPG",
+      "category": "venue",
+      "src": "/photos/venue/24.JPG",
+      "width": 6240,
+      "height": 4160,
+      "alt": "Venue picture 24 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Venue picture 24 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "venue-25",
+      "filename": "25.JPG",
+      "category": "venue",
+      "src": "/photos/venue/25.JPG",
+      "width": 6240,
+      "height": 4160,
+      "alt": "Venue picture 25 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Venue picture 25 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "venue-26",
+      "filename": "26.JPG",
+      "category": "venue",
+      "src": "/photos/venue/26.JPG",
+      "width": 6240,
+      "height": 4160,
+      "alt": "Venue picture 26 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Venue picture 26 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "party-edited-112",
+      "filename": "edited-112.JPG",
+      "category": "party",
+      "src": "/photos/party/edited-112.JPG",
+      "width": 6079,
+      "height": 4053,
+      "alt": "Party picture 1 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Party picture 1 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "party-edited-117",
+      "filename": "edited-117.JPG",
+      "category": "party",
+      "src": "/photos/party/edited-117.JPG",
+      "width": 6222,
+      "height": 4148,
+      "alt": "Party picture 2 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Party picture 2 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "party-edited-121",
+      "filename": "edited-121.JPG",
+      "category": "party",
+      "src": "/photos/party/edited-121.JPG",
+      "width": 6240,
+      "height": 4160,
+      "alt": "Party picture 3 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Party picture 3 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "party-edited-139",
+      "filename": "edited-139.JPG",
+      "category": "party",
+      "src": "/photos/party/edited-139.JPG",
+      "width": 3888,
+      "height": 2592,
+      "alt": "Party picture 4 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Party picture 4 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "party-edited-144",
+      "filename": "edited-144.JPG",
+      "category": "party",
+      "src": "/photos/party/edited-144.JPG",
+      "width": 6240,
+      "height": 4160,
+      "alt": "Party picture 5 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Party picture 5 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "party-edited-152",
+      "filename": "edited-152.JPG",
+      "category": "party",
+      "src": "/photos/party/edited-152.JPG",
+      "width": 3766,
+      "height": 2511,
+      "alt": "Party picture 6 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Party picture 6 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "party-edited-166",
+      "filename": "edited-166.JPG",
+      "category": "party",
+      "src": "/photos/party/edited-166.JPG",
+      "width": 6240,
+      "height": 4160,
+      "alt": "Party picture 7 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Party picture 7 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "party-edited-167",
+      "filename": "edited-167.JPG",
+      "category": "party",
+      "src": "/photos/party/edited-167.JPG",
+      "width": 6240,
+      "height": 4160,
+      "alt": "Party picture 8 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Party picture 8 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "party-edited-169",
+      "filename": "edited-169.JPG",
+      "category": "party",
+      "src": "/photos/party/edited-169.JPG",
+      "width": 5929,
+      "height": 3953,
+      "alt": "Party picture 9 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Party picture 9 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "party-edited-173",
+      "filename": "edited-173.JPG",
+      "category": "party",
+      "src": "/photos/party/edited-173.JPG",
+      "width": 6240,
+      "height": 4160,
+      "alt": "Party picture 10 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Party picture 10 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "party-edited-181",
+      "filename": "edited-181.JPG",
+      "category": "party",
+      "src": "/photos/party/edited-181.JPG",
+      "width": 3780,
+      "height": 2520,
+      "alt": "Party picture 11 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Party picture 11 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "party-edited-182",
+      "filename": "edited-182.JPG",
+      "category": "party",
+      "src": "/photos/party/edited-182.JPG",
+      "width": 3888,
+      "height": 2592,
+      "alt": "Party picture 12 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Party picture 12 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "party-edited-183",
+      "filename": "edited-183.JPG",
+      "category": "party",
+      "src": "/photos/party/edited-183.JPG",
+      "width": 3888,
+      "height": 2592,
+      "alt": "Party picture 13 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Party picture 13 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "party-edited-254",
+      "filename": "edited-254.JPG",
+      "category": "party",
+      "src": "/photos/party/edited-254.JPG",
+      "width": 6188,
+      "height": 4125,
+      "alt": "Party picture 14 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Party picture 14 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "party-edited-255",
+      "filename": "edited-255.JPG",
+      "category": "party",
+      "src": "/photos/party/edited-255.JPG",
+      "width": 6021,
+      "height": 4014,
+      "alt": "Party picture 15 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Party picture 15 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "party-edited-256",
+      "filename": "edited-256.JPG",
+      "category": "party",
+      "src": "/photos/party/edited-256.JPG",
+      "width": 6240,
+      "height": 4160,
+      "alt": "Party picture 16 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Party picture 16 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "party-edited-257",
+      "filename": "edited-257.JPG",
+      "category": "party",
+      "src": "/photos/party/edited-257.JPG",
+      "width": 6240,
+      "height": 4160,
+      "alt": "Party picture 17 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Party picture 17 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "party-edited-258",
+      "filename": "edited-258.JPG",
+      "category": "party",
+      "src": "/photos/party/edited-258.JPG",
+      "width": 6240,
+      "height": 4160,
+      "alt": "Party picture 18 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Party picture 18 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "party-edited-259",
+      "filename": "edited-259.JPG",
+      "category": "party",
+      "src": "/photos/party/edited-259.JPG",
+      "width": 6240,
+      "height": 4160,
+      "alt": "Party picture 19 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Party picture 19 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "party-edited-260",
+      "filename": "edited-260.JPG",
+      "category": "party",
+      "src": "/photos/party/edited-260.JPG",
+      "width": 6240,
+      "height": 4160,
+      "alt": "Party picture 20 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Party picture 20 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "party-edited-262",
+      "filename": "edited-262.JPG",
+      "category": "party",
+      "src": "/photos/party/edited-262.JPG",
+      "width": 3888,
+      "height": 2592,
+      "alt": "Party picture 21 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Party picture 21 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "party-edited-268",
+      "filename": "edited-268.JPG",
+      "category": "party",
+      "src": "/photos/party/edited-268.JPG",
+      "width": 3888,
+      "height": 2592,
+      "alt": "Party picture 22 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Party picture 22 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "party-edited-269",
+      "filename": "edited-269.JPG",
+      "category": "party",
+      "src": "/photos/party/edited-269.JPG",
+      "width": 3888,
+      "height": 2592,
+      "alt": "Party picture 23 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Party picture 23 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "party-edited-270",
+      "filename": "edited-270.JPG",
+      "category": "party",
+      "src": "/photos/party/edited-270.JPG",
+      "width": 3888,
+      "height": 2592,
+      "alt": "Party picture 24 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Party picture 24 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "party-edited-273",
+      "filename": "edited-273.JPG",
+      "category": "party",
+      "src": "/photos/party/edited-273.JPG",
+      "width": 3888,
+      "height": 2592,
+      "alt": "Party picture 25 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Party picture 25 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "party-edited-274",
+      "filename": "edited-274.JPG",
+      "category": "party",
+      "src": "/photos/party/edited-274.JPG",
+      "width": 3888,
+      "height": 2592,
+      "alt": "Party picture 26 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Party picture 26 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "party-edited-276",
+      "filename": "edited-276.JPG",
+      "category": "party",
+      "src": "/photos/party/edited-276.JPG",
+      "width": 3888,
+      "height": 2592,
+      "alt": "Party picture 27 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Party picture 27 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "party-edited-278",
+      "filename": "edited-278.JPG",
+      "category": "party",
+      "src": "/photos/party/edited-278.JPG",
+      "width": 3888,
+      "height": 2592,
+      "alt": "Party picture 28 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Party picture 28 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "party-edited-280",
+      "filename": "edited-280.JPG",
+      "category": "party",
+      "src": "/photos/party/edited-280.JPG",
+      "width": 3888,
+      "height": 2592,
+      "alt": "Party picture 29 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Party picture 29 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "party-edited-281",
+      "filename": "edited-281.JPG",
+      "category": "party",
+      "src": "/photos/party/edited-281.JPG",
+      "width": 6240,
+      "height": 4160,
+      "alt": "Party picture 30 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Party picture 30 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "party-edited-282",
+      "filename": "edited-282.JPG",
+      "category": "party",
+      "src": "/photos/party/edited-282.JPG",
+      "width": 6240,
+      "height": 4160,
+      "alt": "Party picture 31 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Party picture 31 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "party-edited-283",
+      "filename": "edited-283.JPG",
+      "category": "party",
+      "src": "/photos/party/edited-283.JPG",
+      "width": 6240,
+      "height": 4160,
+      "alt": "Party picture 32 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Party picture 32 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "party-edited-284",
+      "filename": "edited-284.JPG",
+      "category": "party",
+      "src": "/photos/party/edited-284.JPG",
+      "width": 6240,
+      "height": 4160,
+      "alt": "Party picture 33 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Party picture 33 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "party-edited-287",
+      "filename": "edited-287.JPG",
+      "category": "party",
+      "src": "/photos/party/edited-287.JPG",
+      "width": 3888,
+      "height": 2592,
+      "alt": "Party picture 34 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Party picture 34 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "party-edited-293",
+      "filename": "edited-293.JPG",
+      "category": "party",
+      "src": "/photos/party/edited-293.JPG",
+      "width": 3888,
+      "height": 2592,
+      "alt": "Party picture 35 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Party picture 35 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "party-edited-294",
+      "filename": "edited-294.JPG",
+      "category": "party",
+      "src": "/photos/party/edited-294.JPG",
+      "width": 6219,
+      "height": 4146,
+      "alt": "Party picture 36 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Party picture 36 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "party-edited-295",
+      "filename": "edited-295.JPG",
+      "category": "party",
+      "src": "/photos/party/edited-295.JPG",
+      "width": 6240,
+      "height": 4160,
+      "alt": "Party picture 37 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Party picture 37 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "party-edited-298",
+      "filename": "edited-298.JPG",
+      "category": "party",
+      "src": "/photos/party/edited-298.JPG",
+      "width": 3888,
+      "height": 2592,
+      "alt": "Party picture 38 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Party picture 38 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "party-edited-302",
+      "filename": "edited-302.JPG",
+      "category": "party",
+      "src": "/photos/party/edited-302.JPG",
+      "width": 6240,
+      "height": 4160,
+      "alt": "Party picture 39 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Party picture 39 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "party-edited-305",
+      "filename": "edited-305.JPG",
+      "category": "party",
+      "src": "/photos/party/edited-305.JPG",
+      "width": 3888,
+      "height": 2592,
+      "alt": "Party picture 40 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Party picture 40 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "party-edited-306",
+      "filename": "edited-306.JPG",
+      "category": "party",
+      "src": "/photos/party/edited-306.JPG",
+      "width": 3888,
+      "height": 2592,
+      "alt": "Party picture 41 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Party picture 41 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "party-edited-307",
+      "filename": "edited-307.JPG",
+      "category": "party",
+      "src": "/photos/party/edited-307.JPG",
+      "width": 6240,
+      "height": 4160,
+      "alt": "Party picture 42 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Party picture 42 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "party-edited-309",
+      "filename": "edited-309.JPG",
+      "category": "party",
+      "src": "/photos/party/edited-309.JPG",
+      "width": 6240,
+      "height": 4160,
+      "alt": "Party picture 43 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Party picture 43 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "party-edited-328",
+      "filename": "edited-328.JPG",
+      "category": "party",
+      "src": "/photos/party/edited-328.JPG",
+      "width": 6240,
+      "height": 4160,
+      "alt": "Party picture 44 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Party picture 44 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "party-edited-330",
+      "filename": "edited-330.JPG",
+      "category": "party",
+      "src": "/photos/party/edited-330.JPG",
+      "width": 3888,
+      "height": 2592,
+      "alt": "Party picture 45 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Party picture 45 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "party-edited-331",
+      "filename": "edited-331.JPG",
+      "category": "party",
+      "src": "/photos/party/edited-331.JPG",
+      "width": 3888,
+      "height": 2592,
+      "alt": "Party picture 46 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Party picture 46 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "party-edited-333",
+      "filename": "edited-333.JPG",
+      "category": "party",
+      "src": "/photos/party/edited-333.JPG",
+      "width": 3888,
+      "height": 2592,
+      "alt": "Party picture 47 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Party picture 47 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "party-edited-335",
+      "filename": "edited-335.JPG",
+      "category": "party",
+      "src": "/photos/party/edited-335.JPG",
+      "width": 3888,
+      "height": 2592,
+      "alt": "Party picture 48 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Party picture 48 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "party-edited-337",
+      "filename": "edited-337.JPG",
+      "category": "party",
+      "src": "/photos/party/edited-337.JPG",
+      "width": 3888,
+      "height": 2592,
+      "alt": "Party picture 49 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Party picture 49 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "party-edited-344",
+      "filename": "edited-344.JPG",
+      "category": "party",
+      "src": "/photos/party/edited-344.JPG",
+      "width": 6240,
+      "height": 4160,
+      "alt": "Party picture 50 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Party picture 50 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "party-edited-351",
+      "filename": "edited-351.JPG",
+      "category": "party",
+      "src": "/photos/party/edited-351.JPG",
+      "width": 6240,
+      "height": 4160,
+      "alt": "Party picture 51 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Party picture 51 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "party-edited-353",
+      "filename": "edited-353.JPG",
+      "category": "party",
+      "src": "/photos/party/edited-353.JPG",
+      "width": 6240,
+      "height": 4160,
+      "alt": "Party picture 52 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Party picture 52 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "party-edited-354",
+      "filename": "edited-354.JPG",
+      "category": "party",
+      "src": "/photos/party/edited-354.JPG",
+      "width": 3888,
+      "height": 2592,
+      "alt": "Party picture 53 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Party picture 53 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "party-edited-359",
+      "filename": "edited-359.JPG",
+      "category": "party",
+      "src": "/photos/party/edited-359.JPG",
+      "width": 6240,
+      "height": 4160,
+      "alt": "Party picture 54 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Party picture 54 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "party-edited-362",
+      "filename": "edited-362.JPG",
+      "category": "party",
+      "src": "/photos/party/edited-362.JPG",
+      "width": 6240,
+      "height": 4160,
+      "alt": "Party picture 55 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Party picture 55 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "party-edited-368",
+      "filename": "edited-368.JPG",
+      "category": "party",
+      "src": "/photos/party/edited-368.JPG",
+      "width": 6240,
+      "height": 4160,
+      "alt": "Party picture 56 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Party picture 56 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "party-edited-369",
+      "filename": "edited-369.JPG",
+      "category": "party",
+      "src": "/photos/party/edited-369.JPG",
+      "width": 6240,
+      "height": 4160,
+      "alt": "Party picture 57 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Party picture 57 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "party-edited-372",
+      "filename": "edited-372.JPG",
+      "category": "party",
+      "src": "/photos/party/edited-372.JPG",
+      "width": 6240,
+      "height": 4160,
+      "alt": "Party picture 58 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Party picture 58 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "party-edited-373",
+      "filename": "edited-373.JPG",
+      "category": "party",
+      "src": "/photos/party/edited-373.JPG",
+      "width": 6240,
+      "height": 4160,
+      "alt": "Party picture 59 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Party picture 59 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "traditions-edited-189",
+      "filename": "edited-189.JPG",
+      "category": "traditions",
+      "src": "/photos/traditions/edited-189.JPG",
+      "width": 6144,
+      "height": 4096,
+      "alt": "Traditions picture 1 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Traditions picture 1 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "traditions-edited-190",
+      "filename": "edited-190.JPG",
+      "category": "traditions",
+      "src": "/photos/traditions/edited-190.JPG",
+      "width": 3888,
+      "height": 2592,
+      "alt": "Traditions picture 2 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Traditions picture 2 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "traditions-edited-191",
+      "filename": "edited-191.JPG",
+      "category": "traditions",
+      "src": "/photos/traditions/edited-191.JPG",
+      "width": 6211,
+      "height": 4141,
+      "alt": "Traditions picture 3 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Traditions picture 3 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "traditions-edited-192",
+      "filename": "edited-192.JPG",
+      "category": "traditions",
+      "src": "/photos/traditions/edited-192.JPG",
+      "width": 3888,
+      "height": 2592,
+      "alt": "Traditions picture 4 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Traditions picture 4 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "traditions-edited-193",
+      "filename": "edited-193.JPG",
+      "category": "traditions",
+      "src": "/photos/traditions/edited-193.JPG",
+      "width": 6240,
+      "height": 4160,
+      "alt": "Traditions picture 5 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Traditions picture 5 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "traditions-edited-194",
+      "filename": "edited-194.JPG",
+      "category": "traditions",
+      "src": "/photos/traditions/edited-194.JPG",
+      "width": 3888,
+      "height": 2592,
+      "alt": "Traditions picture 6 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Traditions picture 6 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "traditions-edited-195",
+      "filename": "edited-195.JPG",
+      "category": "traditions",
+      "src": "/photos/traditions/edited-195.JPG",
+      "width": 6240,
+      "height": 4160,
+      "alt": "Traditions picture 7 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Traditions picture 7 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "traditions-edited-196",
+      "filename": "edited-196.JPG",
+      "category": "traditions",
+      "src": "/photos/traditions/edited-196.JPG",
+      "width": 6015,
+      "height": 4010,
+      "alt": "Traditions picture 8 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Traditions picture 8 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "traditions-edited-197",
+      "filename": "edited-197.JPG",
+      "category": "traditions",
+      "src": "/photos/traditions/edited-197.JPG",
+      "width": 6203,
+      "height": 4135,
+      "alt": "Traditions picture 9 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Traditions picture 9 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "traditions-edited-198",
+      "filename": "edited-198.JPG",
+      "category": "traditions",
+      "src": "/photos/traditions/edited-198.JPG",
+      "width": 6240,
+      "height": 4160,
+      "alt": "Traditions picture 10 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Traditions picture 10 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "traditions-edited-200",
+      "filename": "edited-200.JPG",
+      "category": "traditions",
+      "src": "/photos/traditions/edited-200.JPG",
+      "width": 6240,
+      "height": 4160,
+      "alt": "Traditions picture 11 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Traditions picture 11 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "traditions-edited-201",
+      "filename": "edited-201.JPG",
+      "category": "traditions",
+      "src": "/photos/traditions/edited-201.JPG",
+      "width": 6240,
+      "height": 4160,
+      "alt": "Traditions picture 12 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Traditions picture 12 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "traditions-edited-202",
+      "filename": "edited-202.JPG",
+      "category": "traditions",
+      "src": "/photos/traditions/edited-202.JPG",
+      "width": 6161,
+      "height": 4107,
+      "alt": "Traditions picture 13 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Traditions picture 13 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "traditions-edited-203",
+      "filename": "edited-203.JPG",
+      "category": "traditions",
+      "src": "/photos/traditions/edited-203.JPG",
+      "width": 6114,
+      "height": 4076,
+      "alt": "Traditions picture 14 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Traditions picture 14 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "traditions-edited-204",
+      "filename": "edited-204.JPG",
+      "category": "traditions",
+      "src": "/photos/traditions/edited-204.JPG",
+      "width": 6136,
+      "height": 4091,
+      "alt": "Traditions picture 15 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Traditions picture 15 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "traditions-edited-206",
+      "filename": "edited-206.JPG",
+      "category": "traditions",
+      "src": "/photos/traditions/edited-206.JPG",
+      "width": 3854,
+      "height": 2569,
+      "alt": "Traditions picture 16 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Traditions picture 16 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "traditions-edited-207",
+      "filename": "edited-207.JPG",
+      "category": "traditions",
+      "src": "/photos/traditions/edited-207.JPG",
+      "width": 6240,
+      "height": 4160,
+      "alt": "Traditions picture 17 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Traditions picture 17 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "traditions-edited-209",
+      "filename": "edited-209.JPG",
+      "category": "traditions",
+      "src": "/photos/traditions/edited-209.JPG",
+      "width": 3888,
+      "height": 2592,
+      "alt": "Traditions picture 18 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Traditions picture 18 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "traditions-edited-210",
+      "filename": "edited-210.JPG",
+      "category": "traditions",
+      "src": "/photos/traditions/edited-210.JPG",
+      "width": 3835,
+      "height": 2557,
+      "alt": "Traditions picture 19 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Traditions picture 19 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "traditions-edited-211",
+      "filename": "edited-211.JPG",
+      "category": "traditions",
+      "src": "/photos/traditions/edited-211.JPG",
+      "width": 3888,
+      "height": 2592,
+      "alt": "Traditions picture 20 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Traditions picture 20 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "traditions-edited-212",
+      "filename": "edited-212.JPG",
+      "category": "traditions",
+      "src": "/photos/traditions/edited-212.JPG",
+      "width": 3888,
+      "height": 2592,
+      "alt": "Traditions picture 21 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Traditions picture 21 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "traditions-edited-213",
+      "filename": "edited-213.JPG",
+      "category": "traditions",
+      "src": "/photos/traditions/edited-213.JPG",
+      "width": 3888,
+      "height": 2592,
+      "alt": "Traditions picture 22 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Traditions picture 22 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "traditions-edited-214",
+      "filename": "edited-214.JPG",
+      "category": "traditions",
+      "src": "/photos/traditions/edited-214.JPG",
+      "width": 3888,
+      "height": 2592,
+      "alt": "Traditions picture 23 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Traditions picture 23 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "traditions-edited-215",
+      "filename": "edited-215.JPG",
+      "category": "traditions",
+      "src": "/photos/traditions/edited-215.JPG",
+      "width": 3888,
+      "height": 2592,
+      "alt": "Traditions picture 24 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Traditions picture 24 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "traditions-edited-216",
+      "filename": "edited-216.JPG",
+      "category": "traditions",
+      "src": "/photos/traditions/edited-216.JPG",
+      "width": 6122,
+      "height": 4081,
+      "alt": "Traditions picture 25 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Traditions picture 25 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "traditions-edited-217",
+      "filename": "edited-217.JPG",
+      "category": "traditions",
+      "src": "/photos/traditions/edited-217.JPG",
+      "width": 6158,
+      "height": 4105,
+      "alt": "Traditions picture 26 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Traditions picture 26 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "traditions-edited-218",
+      "filename": "edited-218.JPG",
+      "category": "traditions",
+      "src": "/photos/traditions/edited-218.JPG",
+      "width": 3818,
+      "height": 2545,
+      "alt": "Traditions picture 27 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Traditions picture 27 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "traditions-edited-219",
+      "filename": "edited-219.JPG",
+      "category": "traditions",
+      "src": "/photos/traditions/edited-219.JPG",
+      "width": 6206,
+      "height": 4137,
+      "alt": "Traditions picture 28 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Traditions picture 28 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "traditions-edited-220",
+      "filename": "edited-220.JPG",
+      "category": "traditions",
+      "src": "/photos/traditions/edited-220.JPG",
+      "width": 3888,
+      "height": 2592,
+      "alt": "Traditions picture 29 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Traditions picture 29 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "traditions-edited-221",
+      "filename": "edited-221.JPG",
+      "category": "traditions",
+      "src": "/photos/traditions/edited-221.JPG",
+      "width": 3888,
+      "height": 2592,
+      "alt": "Traditions picture 30 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Traditions picture 30 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "traditions-edited-222",
+      "filename": "edited-222.JPG",
+      "category": "traditions",
+      "src": "/photos/traditions/edited-222.JPG",
+      "width": 3888,
+      "height": 2592,
+      "alt": "Traditions picture 31 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Traditions picture 31 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "traditions-edited-223",
+      "filename": "edited-223.JPG",
+      "category": "traditions",
+      "src": "/photos/traditions/edited-223.JPG",
+      "width": 3888,
+      "height": 2592,
+      "alt": "Traditions picture 32 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Traditions picture 32 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "traditions-edited-224",
+      "filename": "edited-224.JPG",
+      "category": "traditions",
+      "src": "/photos/traditions/edited-224.JPG",
+      "width": 3888,
+      "height": 2592,
+      "alt": "Traditions picture 33 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Traditions picture 33 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "traditions-edited-225",
+      "filename": "edited-225.JPG",
+      "category": "traditions",
+      "src": "/photos/traditions/edited-225.JPG",
+      "width": 3888,
+      "height": 2592,
+      "alt": "Traditions picture 34 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Traditions picture 34 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "traditions-edited-226",
+      "filename": "edited-226.JPG",
+      "category": "traditions",
+      "src": "/photos/traditions/edited-226.JPG",
+      "width": 3829,
+      "height": 2553,
+      "alt": "Traditions picture 35 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Traditions picture 35 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "traditions-edited-227",
+      "filename": "edited-227.JPG",
+      "category": "traditions",
+      "src": "/photos/traditions/edited-227.JPG",
+      "width": 3827,
+      "height": 2551,
+      "alt": "Traditions picture 36 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Traditions picture 36 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "traditions-edited-228",
+      "filename": "edited-228.JPG",
+      "category": "traditions",
+      "src": "/photos/traditions/edited-228.JPG",
+      "width": 3888,
+      "height": 2592,
+      "alt": "Traditions picture 37 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Traditions picture 37 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "traditions-edited-229",
+      "filename": "edited-229.JPG",
+      "category": "traditions",
+      "src": "/photos/traditions/edited-229.JPG",
+      "width": 3861,
+      "height": 2574,
+      "alt": "Traditions picture 38 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Traditions picture 38 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "traditions-edited-230",
+      "filename": "edited-230.JPG",
+      "category": "traditions",
+      "src": "/photos/traditions/edited-230.JPG",
+      "width": 6196,
+      "height": 4131,
+      "alt": "Traditions picture 39 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Traditions picture 39 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "traditions-edited-231",
+      "filename": "edited-231.JPG",
+      "category": "traditions",
+      "src": "/photos/traditions/edited-231.JPG",
+      "width": 6240,
+      "height": 4160,
+      "alt": "Traditions picture 40 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Traditions picture 40 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "traditions-edited-234",
+      "filename": "edited-234.JPG",
+      "category": "traditions",
+      "src": "/photos/traditions/edited-234.JPG",
+      "width": 3840,
+      "height": 2560,
+      "alt": "Traditions picture 41 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Traditions picture 41 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "traditions-edited-235",
+      "filename": "edited-235.JPG",
+      "category": "traditions",
+      "src": "/photos/traditions/edited-235.JPG",
+      "width": 3888,
+      "height": 2592,
+      "alt": "Traditions picture 42 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Traditions picture 42 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "traditions-edited-236",
+      "filename": "edited-236.JPG",
+      "category": "traditions",
+      "src": "/photos/traditions/edited-236.JPG",
+      "width": 6240,
+      "height": 4160,
+      "alt": "Traditions picture 43 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Traditions picture 43 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "traditions-edited-237",
+      "filename": "edited-237.JPG",
+      "category": "traditions",
+      "src": "/photos/traditions/edited-237.JPG",
+      "width": 3888,
+      "height": 2592,
+      "alt": "Traditions picture 44 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Traditions picture 44 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "traditions-edited-238",
+      "filename": "edited-238.JPG",
+      "category": "traditions",
+      "src": "/photos/traditions/edited-238.JPG",
+      "width": 3888,
+      "height": 2592,
+      "alt": "Traditions picture 45 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Traditions picture 45 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "traditions-edited-239",
+      "filename": "edited-239.JPG",
+      "category": "traditions",
+      "src": "/photos/traditions/edited-239.JPG",
+      "width": 6240,
+      "height": 4160,
+      "alt": "Traditions picture 46 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Traditions picture 46 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "traditions-edited-240",
+      "filename": "edited-240.JPG",
+      "category": "traditions",
+      "src": "/photos/traditions/edited-240.JPG",
+      "width": 6240,
+      "height": 4160,
+      "alt": "Traditions picture 47 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Traditions picture 47 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "guests-edited-111",
+      "filename": "edited-111.JPG",
+      "category": "guests",
+      "src": "/photos/guests/edited-111.JPG",
+      "width": 6177,
+      "height": 4118,
+      "alt": "Guests picture 1 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Guests picture 1 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "guests-edited-129",
+      "filename": "edited-129.JPG",
+      "category": "guests",
+      "src": "/photos/guests/edited-129.JPG",
+      "width": 6174,
+      "height": 4116,
+      "alt": "Guests picture 2 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Guests picture 2 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "guests-edited-131",
+      "filename": "edited-131.JPG",
+      "category": "guests",
+      "src": "/photos/guests/edited-131.JPG",
+      "width": 6085,
+      "height": 4057,
+      "alt": "Guests picture 3 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Guests picture 3 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "guests-edited-132",
+      "filename": "edited-132.JPG",
+      "category": "guests",
+      "src": "/photos/guests/edited-132.JPG",
+      "width": 6237,
+      "height": 4158,
+      "alt": "Guests picture 4 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Guests picture 4 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "guests-edited-133",
+      "filename": "edited-133.JPG",
+      "category": "guests",
+      "src": "/photos/guests/edited-133.JPG",
+      "width": 6240,
+      "height": 4160,
+      "alt": "Guests picture 5 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Guests picture 5 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "guests-edited-134",
+      "filename": "edited-134.JPG",
+      "category": "guests",
+      "src": "/photos/guests/edited-134.JPG",
+      "width": 6240,
+      "height": 4160,
+      "alt": "Guests picture 6 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Guests picture 6 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "guests-edited-135",
+      "filename": "edited-135.JPG",
+      "category": "guests",
+      "src": "/photos/guests/edited-135.JPG",
+      "width": 6240,
+      "height": 4160,
+      "alt": "Guests picture 7 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Guests picture 7 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "guests-edited-136",
+      "filename": "edited-136.JPG",
+      "category": "guests",
+      "src": "/photos/guests/edited-136.JPG",
+      "width": 6240,
+      "height": 4160,
+      "alt": "Guests picture 8 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Guests picture 8 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "guests-edited-137",
+      "filename": "edited-137.JPG",
+      "category": "guests",
+      "src": "/photos/guests/edited-137.JPG",
+      "width": 6240,
+      "height": 4160,
+      "alt": "Guests picture 9 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Guests picture 9 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "guests-edited-140",
+      "filename": "edited-140.JPG",
+      "category": "guests",
+      "src": "/photos/guests/edited-140.JPG",
+      "width": 3752,
+      "height": 2501,
+      "alt": "Guests picture 10 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Guests picture 10 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "guests-edited-141",
+      "filename": "edited-141.JPG",
+      "category": "guests",
+      "src": "/photos/guests/edited-141.JPG",
+      "width": 6240,
+      "height": 4160,
+      "alt": "Guests picture 11 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Guests picture 11 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "guests-edited-158",
+      "filename": "edited-158.JPG",
+      "category": "guests",
+      "src": "/photos/guests/edited-158.JPG",
+      "width": 6155,
+      "height": 4103,
+      "alt": "Guests picture 12 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Guests picture 12 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "guests-edited-160",
+      "filename": "edited-160.JPG",
+      "category": "guests",
+      "src": "/photos/guests/edited-160.JPG",
+      "width": 6240,
+      "height": 4160,
+      "alt": "Guests picture 13 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Guests picture 13 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "guests-edited-162",
+      "filename": "edited-162.JPG",
+      "category": "guests",
+      "src": "/photos/guests/edited-162.JPG",
+      "width": 6145,
+      "height": 4097,
+      "alt": "Guests picture 14 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Guests picture 14 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "guests-edited-310",
+      "filename": "edited-310.JPG",
+      "category": "guests",
+      "src": "/photos/guests/edited-310.JPG",
+      "width": 6000,
+      "height": 4000,
+      "alt": "Guests picture 15 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Guests picture 15 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "guests-edited-311",
+      "filename": "edited-311.JPG",
+      "category": "guests",
+      "src": "/photos/guests/edited-311.JPG",
+      "width": 6000,
+      "height": 4000,
+      "alt": "Guests picture 16 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Guests picture 16 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "guests-edited-312",
+      "filename": "edited-312.JPG",
+      "category": "guests",
+      "src": "/photos/guests/edited-312.JPG",
+      "width": 6000,
+      "height": 4000,
+      "alt": "Guests picture 17 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Guests picture 17 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "guests-edited-313",
+      "filename": "edited-313.JPG",
+      "category": "guests",
+      "src": "/photos/guests/edited-313.JPG",
+      "width": 6000,
+      "height": 4000,
+      "alt": "Guests picture 18 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Guests picture 18 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "guests-edited-314",
+      "filename": "edited-314.JPG",
+      "category": "guests",
+      "src": "/photos/guests/edited-314.JPG",
+      "width": 6000,
+      "height": 4000,
+      "alt": "Guests picture 19 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Guests picture 19 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "guests-edited-315",
+      "filename": "edited-315.JPG",
+      "category": "guests",
+      "src": "/photos/guests/edited-315.JPG",
+      "width": 6000,
+      "height": 4000,
+      "alt": "Guests picture 20 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Guests picture 20 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "guests-edited-316",
+      "filename": "edited-316.JPG",
+      "category": "guests",
+      "src": "/photos/guests/edited-316.JPG",
+      "width": 6000,
+      "height": 4000,
+      "alt": "Guests picture 21 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Guests picture 21 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "guests-edited-317",
+      "filename": "edited-317.JPG",
+      "category": "guests",
+      "src": "/photos/guests/edited-317.JPG",
+      "width": 6000,
+      "height": 4000,
+      "alt": "Guests picture 22 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Guests picture 22 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "guests-edited-318",
+      "filename": "edited-318.JPG",
+      "category": "guests",
+      "src": "/photos/guests/edited-318.JPG",
+      "width": 6000,
+      "height": 4000,
+      "alt": "Guests picture 23 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Guests picture 23 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "guests-edited-319",
+      "filename": "edited-319.JPG",
+      "category": "guests",
+      "src": "/photos/guests/edited-319.JPG",
+      "width": 6000,
+      "height": 4000,
+      "alt": "Guests picture 24 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Guests picture 24 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "guests-edited-320",
+      "filename": "edited-320.JPG",
+      "category": "guests",
+      "src": "/photos/guests/edited-320.JPG",
+      "width": 6000,
+      "height": 4000,
+      "alt": "Guests picture 25 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Guests picture 25 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "guests-edited-321",
+      "filename": "edited-321.JPG",
+      "category": "guests",
+      "src": "/photos/guests/edited-321.JPG",
+      "width": 6000,
+      "height": 4000,
+      "alt": "Guests picture 26 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Guests picture 26 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "guests-edited-322",
+      "filename": "edited-322.JPG",
+      "category": "guests",
+      "src": "/photos/guests/edited-322.JPG",
+      "width": 6000,
+      "height": 4000,
+      "alt": "Guests picture 27 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Guests picture 27 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "guests-edited-323",
+      "filename": "edited-323.JPG",
+      "category": "guests",
+      "src": "/photos/guests/edited-323.JPG",
+      "width": 6000,
+      "height": 4000,
+      "alt": "Guests picture 28 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Guests picture 28 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "guests-edited-324",
+      "filename": "edited-324.JPG",
+      "category": "guests",
+      "src": "/photos/guests/edited-324.JPG",
+      "width": 6000,
+      "height": 4000,
+      "alt": "Guests picture 29 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Guests picture 29 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "guests-edited-325",
+      "filename": "edited-325.JPG",
+      "category": "guests",
+      "src": "/photos/guests/edited-325.JPG",
+      "width": 6000,
+      "height": 4000,
+      "alt": "Guests picture 30 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Guests picture 30 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "guests-edited-326",
+      "filename": "edited-326.JPG",
+      "category": "guests",
+      "src": "/photos/guests/edited-326.JPG",
+      "width": 6000,
+      "height": 4000,
+      "alt": "Guests picture 31 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Guests picture 31 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "guests-edited-347",
+      "filename": "edited-347.JPG",
+      "category": "guests",
+      "src": "/photos/guests/edited-347.JPG",
+      "width": 6240,
+      "height": 4160,
+      "alt": "Guests picture 32 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Guests picture 32 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "guests-edited-348",
+      "filename": "edited-348.JPG",
+      "category": "guests",
+      "src": "/photos/guests/edited-348.JPG",
+      "width": 6240,
+      "height": 4160,
+      "alt": "Guests picture 33 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Guests picture 33 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "guests-edited-349",
+      "filename": "edited-349.JPG",
+      "category": "guests",
+      "src": "/photos/guests/edited-349.JPG",
+      "width": 6240,
+      "height": 4160,
+      "alt": "Guests picture 34 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Guests picture 34 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "guests-edited-350",
+      "filename": "edited-350.JPG",
+      "category": "guests",
+      "src": "/photos/guests/edited-350.JPG",
+      "width": 6240,
+      "height": 4160,
+      "alt": "Guests picture 35 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Guests picture 35 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "guests-edited-375",
+      "filename": "edited-375.JPG",
+      "category": "guests",
+      "src": "/photos/guests/edited-375.JPG",
+      "width": 6240,
+      "height": 4160,
+      "alt": "Guests picture 36 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Guests picture 36 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "guests-edited-376",
+      "filename": "edited-376.JPG",
+      "category": "guests",
+      "src": "/photos/guests/edited-376.JPG",
+      "width": 6240,
+      "height": 4160,
+      "alt": "Guests picture 37 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Guests picture 37 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "guests-edited-377",
+      "filename": "edited-377.JPG",
+      "category": "guests",
+      "src": "/photos/guests/edited-377.JPG",
+      "width": 6240,
+      "height": 4160,
+      "alt": "Guests picture 38 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Guests picture 38 from October 3, 2026 at Cubo Angelo Resort."
+    },
+    {
+      "id": "guests-edited-378",
+      "filename": "edited-378.JPG",
+      "category": "guests",
+      "src": "/photos/guests/edited-378.JPG",
+      "width": 6240,
+      "height": 4160,
+      "alt": "Guests picture 39 from Rion Ibay Hug's 7th birthday event.",
+      "caption": "Guests picture 39 from October 3, 2026 at Cubo Angelo Resort."
+    }
+  ]
+}

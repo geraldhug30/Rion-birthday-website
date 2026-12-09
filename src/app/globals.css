@@ -1,0 +1,144 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+/*
+ * Photo-Matched "Rion's Grand Line" Palette
+ * Sampled directly from the birthday event photos (Rion's red-and-black suit,
+ * cream balloons/marquee letters, and Cubo Angelo Resort timber walls):
+ * - Warm Ivory:   #FAF6F0 (primary page background)
+ * - Soft Linen:   #F1E8DC (card and secondary container surface)
+ * - Sand Border:  #D8CBB8 (clean borders and dividers)
+ * - Crimson Red:  #B21D2E (primary buttons, active nav, highlight badges)
+ * - Suit Charcoal:#1E1F24 (header, footer, headings, and body ink)
+ */
+@plugin "daisyui/theme" {
+  name: "rion-crimson";
+  default: true;
+  prefersdark: false;
+  color-scheme: "light";
+  --color-base-100: #FAF6F0;
+  --color-base-200: #F1E8DC;
+  --color-base-300: #D8CBB8;
+  --color-base-content: #1E1F24;
+  --color-primary: #B21D2E;
+  --color-primary-content: #FFFFFF;
+  --color-secondary: #1E1F24;
+  --color-secondary-content: #FAF6F0;
+  --color-accent: #B21D2E;
+  --color-accent-content: #FFFFFF;
+  --color-neutral: #1E1F24;
+  --color-neutral-content: #FAF6F0;
+  --color-info: #1E1F24;
+  --color-info-content: #FAF6F0;
+  --color-success: #B21D2E;
+  --color-success-content: #FFFFFF;
+  --color-warning: #D8CBB8;
+  --color-warning-content: #1E1F24;
+  --color-error: #B21D2E;
+  --color-error-content: #FFFFFF;
+  --radius-selector: 9999px;
+  --radius-field: 0.75rem;
+  --radius-box: 0rem;
+}
+
+@theme inline {
+  --font-sans: var(--font-roboto), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-roboto-mono), ui-monospace, SFMono-Regular, monospace;
+  --color-rion-ivory: #FAF6F0;
+  --color-rion-linen: #F1E8DC;
+  --color-rion-sand: #D8CBB8;
+  --color-rion-crimson: #B21D2E;
+  --color-rion-charcoal: #1E1F24;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #FAF6F0;
+  color: #1E1F24;
+}
+
+body {
+  font-family: var(--font-roboto), ui-sans-serif, system-ui, sans-serif;
+  background-color: #FAF6F0;
+  color: #1E1F24;
+  min-height: 100vh;
+}
+
+/* Highlighted text uses Roboto Mono per design specification */
+h1,
+h2,
+h3,
+h4,
+.font-highlight {
+  font-family: var(--font-roboto-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Main page flat modern cards (no background shadow) */
+.rc-card-flat {
+  background-color: #F1E8DC;
+  color: #1E1F24;
+  border: 1px solid #D8CBB8;
+  border-radius: 0;
+  box-shadow: none;
+  transition: border-color 220ms ease, transform 220ms ease;
+}
+
+.rc-card-flat-hover:hover {
+  border-color: #B21D2E;
+  transform: translateY(-2px);
+}
+
+/* Subpage cards without unnecessary border-radius */
+.rc-card {
+  background-color: #F1E8DC;
+  color: #1E1F24;
+  border: 1px solid #D8CBB8;
+  border-radius: 0;
+  box-shadow: 0 12px 26px -10px rgba(30, 31, 36, 0.14);
+  transition: transform 220ms ease, border-color 220ms ease, box-shadow 220ms ease;
+}
+
+.rc-card-hover:hover {
+  transform: translateY(-3px);
+  border-color: #B21D2E;
+  box-shadow: 0 16px 32px -10px rgba(178, 29, 46, 0.2);
+}
+
+.rc-surface-ivory {
+  background-color: #FAF6F0;
+  color: #1E1F24;
+  border: 1px solid #D8CBB8;
+  border-radius: 0;
+}
+
+/* Rounded pill buttons */
+.rc-btn-primary {
+  background-color: #B21D2E;
+  color: #FFFFFF;
+  border: 1px solid #B21D2E;
+  border-radius: 9999px;
+  font-family: var(--font-roboto-mono), ui-monospace, SFMono-Regular, monospace;
+  transition: transform 200ms ease, background-color 200ms ease, border-color 200ms ease;
+}
+
+.rc-btn-primary:hover {
+  background-color: #1E1F24;
+  border-color: #1E1F24;
+  transform: translateY(-1px);
+}
+
+.rc-btn-secondary {
+  background-color: #FAF6F0;
+  color: #1E1F24;
+  border: 1px solid #D8CBB8;
+  border-radius: 9999px;
+  font-family: var(--font-roboto-mono), ui-monospace, SFMono-Regular, monospace;
+  transition: transform 200ms ease, background-color 200ms ease, color 200ms ease, border-color 200ms ease;
+}
+
+.rc-btn-secondary:hover {
+  background-color: #1E1F24;
+  color: #FAF6F0;
+  border-color: #1E1F24;
+  transform: translateY(-1px);
+}
