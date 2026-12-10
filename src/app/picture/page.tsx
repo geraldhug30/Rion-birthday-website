@@ -29,28 +29,28 @@ export default async function PicturePage({ searchParams }: PicturePageProps) {
   return (
     <div className="space-y-8 sm:space-y-10">
       <MotionReveal>
-        <section className="rc-card p-6 sm:p-8">
+        <section className="rc-card rc-hero p-6 sm:p-10">
           <div className="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
             <div className="space-y-3">
-              <div className="inline-flex items-center gap-2 border border-[#B21D2E] bg-[#B21D2E] px-3.5 py-1.5 font-highlight text-xs font-semibold text-white">
+              <div className="rc-eyebrow">
                 <Camera className="h-4 w-4" aria-hidden="true" />
                 <span>Complete Event Gallery</span>
               </div>
-              <h1 className="font-highlight text-3xl font-bold text-[#1E1F24] sm:text-4xl">
+              <h1 className="text-4xl font-black text-rion-charcoal sm:text-5xl">
                 Birthday Pictures
               </h1>
-              <p className="max-w-2xl text-sm leading-relaxed text-[#1E1F24]/90 sm:text-base">
+              <p className="max-w-[62ch] text-base text-rion-muted sm:text-lg">
                 Every picture from {CELEBRANT_INFO.name}&apos;s 7th birthday at{" "}
                 {CELEBRANT_INFO.venue} is posted here. Select a category or click
                 any picture to open a large view.
               </p>
             </div>
 
-            <div className="rc-surface-ivory shrink-0 px-6 py-4 text-center">
-              <p className="font-highlight text-2xl font-bold text-[#1E1F24]">
+            <div className="rc-surface-ivory shrink-0 self-start px-6 py-4 text-left md:self-center">
+              <p className="text-2xl font-bold text-rion-charcoal">
                 {initialData.counts.all}
               </p>
-              <p className="font-highlight text-xs font-semibold text-[#1E1F24]/80">
+              <p className="text-xs font-bold text-rion-muted">
                 Total Pictures
               </p>
             </div>

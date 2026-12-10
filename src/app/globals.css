@@ -1,144 +1,175 @@
 @import "tailwindcss";
 @plugin "daisyui";
 
-/*
- * Photo-Matched "Rion's Grand Line" Palette
- * Sampled directly from the birthday event photos (Rion's red-and-black suit,
- * cream balloons/marquee letters, and Cubo Angelo Resort timber walls):
- * - Warm Ivory:   #FAF6F0 (primary page background)
- * - Soft Linen:   #F1E8DC (card and secondary container surface)
- * - Sand Border:  #D8CBB8 (clean borders and dividers)
- * - Crimson Red:  #B21D2E (primary buttons, active nav, highlight badges)
- * - Suit Charcoal:#1E1F24 (header, footer, headings, and body ink)
- */
-@plugin "daisyui/theme" {
-  name: "rion-crimson";
-  default: true;
-  prefersdark: false;
-  color-scheme: "light";
-  --color-base-100: #FAF6F0;
-  --color-base-200: #F1E8DC;
-  --color-base-300: #D8CBB8;
-  --color-base-content: #1E1F24;
-  --color-primary: #B21D2E;
-  --color-primary-content: #FFFFFF;
-  --color-secondary: #1E1F24;
-  --color-secondary-content: #FAF6F0;
-  --color-accent: #B21D2E;
-  --color-accent-content: #FFFFFF;
-  --color-neutral: #1E1F24;
-  --color-neutral-content: #FAF6F0;
-  --color-info: #1E1F24;
-  --color-info-content: #FAF6F0;
-  --color-success: #B21D2E;
-  --color-success-content: #FFFFFF;
-  --color-warning: #D8CBB8;
-  --color-warning-content: #1E1F24;
-  --color-error: #B21D2E;
-  --color-error-content: #FFFFFF;
-  --radius-selector: 9999px;
-  --radius-field: 0.75rem;
-  --radius-box: 0rem;
+@theme {
+  --font-sans: "Lato", ui-sans-serif, system-ui, sans-serif;
+  --color-rion-ivory: #faf7f1;
+  --color-rion-paper: #fffdf9;
+  --color-rion-linen: #f1e8dc;
+  --color-rion-sand: #ded2c3;
+  --color-rion-gold: #d9b77d;
+  --color-rion-bronze: #78562e;
+  --color-rion-crimson: #793644;
+  --color-rion-wine: #5a2633;
+  --color-rion-charcoal: #2b2327;
+  --color-rion-muted: #66585c;
 }
 
-@theme inline {
-  --font-sans: var(--font-roboto), ui-sans-serif, system-ui, sans-serif;
-  --font-mono: var(--font-roboto-mono), ui-monospace, SFMono-Regular, monospace;
-  --color-rion-ivory: #FAF6F0;
-  --color-rion-linen: #F1E8DC;
-  --color-rion-sand: #D8CBB8;
-  --color-rion-crimson: #B21D2E;
-  --color-rion-charcoal: #1E1F24;
+@layer base {
+  html {
+    background: var(--color-rion-ivory);
+    color: var(--color-rion-charcoal);
+    scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
+  }
+
+  body {
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3, h4 {
+    text-wrap: balance;
+    letter-spacing: -0.025em;
+    line-height: 1.15;
+  }
+
+  p {
+    line-height: 1.7;
+  }
+
+  :where(a, button):focus-visible {
+    outline: 2px solid var(--color-rion-bronze);
+    outline-offset: 4px;
+  }
+
+  header :where(a, button):focus-visible,
+  footer :where(a, button):focus-visible {
+    outline-color: var(--color-rion-gold);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
 }
 
-html {
-  scroll-behavior: smooth;
-  background-color: #FAF6F0;
-  color: #1E1F24;
-}
+@layer components {
+  .rc-card-flat,
+  .rc-card {
+    background: var(--color-rion-paper);
+    color: var(--color-rion-charcoal);
+    border: 1px solid var(--color-rion-sand);
+    border-radius: 1rem;
+    box-shadow: 0 12px 32px -24px #2b23274d;
+    transition: border-color 180ms ease, box-shadow 180ms ease;
+  }
 
-body {
-  font-family: var(--font-roboto), ui-sans-serif, system-ui, sans-serif;
-  background-color: #FAF6F0;
-  color: #1E1F24;
-  min-height: 100vh;
-}
+  .rc-card-flat-hover:hover,
+  .rc-card-hover:hover {
+    border-color: var(--color-rion-gold);
+    box-shadow: 0 14px 30px -20px #5a26334d;
+  }
 
-/* Highlighted text uses Roboto Mono per design specification */
-h1,
-h2,
-h3,
-h4,
-.font-highlight {
-  font-family: var(--font-roboto-mono), ui-monospace, SFMono-Regular, monospace;
-}
+  .rc-surface-ivory {
+    background: var(--color-rion-ivory);
+    color: var(--color-rion-charcoal);
+    border: 1px solid var(--color-rion-sand);
+    border-radius: 0.875rem;
+  }
 
-/* Main page flat modern cards (no background shadow) */
-.rc-card-flat {
-  background-color: #F1E8DC;
-  color: #1E1F24;
-  border: 1px solid #D8CBB8;
-  border-radius: 0;
-  box-shadow: none;
-  transition: border-color 220ms ease, transform 220ms ease;
-}
+  .rc-hero {
+    background: linear-gradient(125deg, var(--color-rion-paper) 46%, var(--color-rion-linen));
+  }
 
-.rc-card-flat-hover:hover {
-  border-color: #B21D2E;
-  transform: translateY(-2px);
-}
+  .rc-section {
+    border-top: 1px solid var(--color-rion-sand);
+    padding-top: clamp(1.75rem, 4vw, 3.5rem);
+  }
 
-/* Subpage cards without unnecessary border-radius */
-.rc-card {
-  background-color: #F1E8DC;
-  color: #1E1F24;
-  border: 1px solid #D8CBB8;
-  border-radius: 0;
-  box-shadow: 0 12px 26px -10px rgba(30, 31, 36, 0.14);
-  transition: transform 220ms ease, border-color 220ms ease, box-shadow 220ms ease;
-}
+  .rc-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--color-rion-crimson);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+  }
 
-.rc-card-hover:hover {
-  transform: translateY(-3px);
-  border-color: #B21D2E;
-  box-shadow: 0 16px 32px -10px rgba(178, 29, 46, 0.2);
-}
+  .rc-eyebrow svg {
+    color: var(--color-rion-bronze);
+  }
 
-.rc-surface-ivory {
-  background-color: #FAF6F0;
-  color: #1E1F24;
-  border: 1px solid #D8CBB8;
-  border-radius: 0;
-}
+  footer .rc-eyebrow svg {
+    color: var(--color-rion-gold);
+  }
 
-/* Rounded pill buttons */
-.rc-btn-primary {
-  background-color: #B21D2E;
-  color: #FFFFFF;
-  border: 1px solid #B21D2E;
-  border-radius: 9999px;
-  font-family: var(--font-roboto-mono), ui-monospace, SFMono-Regular, monospace;
-  transition: transform 200ms ease, background-color 200ms ease, border-color 200ms ease;
-}
+  .rc-btn-primary,
+  .rc-btn-secondary,
+  .rc-btn-icon,
+  .rc-nav-link {
+    border: 1px solid transparent;
+    border-radius: 0.65rem;
+    transition: background-color 180ms ease, color 180ms ease, border-color 180ms ease;
+  }
 
-.rc-btn-primary:hover {
-  background-color: #1E1F24;
-  border-color: #1E1F24;
-  transform: translateY(-1px);
-}
+  .rc-btn-primary,
+  .rc-nav-link[aria-current="page"] {
+    background: var(--color-rion-crimson);
+    color: white;
+  }
 
-.rc-btn-secondary {
-  background-color: #FAF6F0;
-  color: #1E1F24;
-  border: 1px solid #D8CBB8;
-  border-radius: 9999px;
-  font-family: var(--font-roboto-mono), ui-monospace, SFMono-Regular, monospace;
-  transition: transform 200ms ease, background-color 200ms ease, color 200ms ease, border-color 200ms ease;
-}
+  .rc-btn-primary:not(:disabled):hover,
+  .rc-nav-link[aria-current="page"]:hover {
+    background: var(--color-rion-wine);
+  }
 
-.rc-btn-secondary:hover {
-  background-color: #1E1F24;
-  color: #FAF6F0;
-  border-color: #1E1F24;
-  transform: translateY(-1px);
+  .rc-btn-primary svg,
+  .rc-nav-link[aria-current="page"] svg {
+    color: var(--color-rion-gold);
+  }
+
+  .rc-btn-secondary,
+  .rc-btn-icon {
+    background: var(--color-rion-linen);
+    border-color: #c5ac96;
+    color: var(--color-rion-wine);
+  }
+
+  .rc-btn-secondary:not(:disabled):hover,
+  .rc-btn-icon:not(:disabled):hover {
+    background: var(--color-rion-sand);
+    border-color: var(--color-rion-bronze);
+  }
+
+  .rc-btn-icon {
+    display: inline-grid;
+    width: 2.75rem;
+    height: 2.75rem;
+    place-items: center;
+    flex-shrink: 0;
+  }
+
+  .rc-nav-link {
+    background: #42343c;
+    border-color: #715c64;
+    color: var(--color-rion-ivory);
+  }
+
+  .rc-nav-link:hover {
+    background: #56424c;
+  }
+
+  .rc-detail-icon {
+    background: var(--color-rion-linen);
+    color: var(--color-rion-bronze);
+    border-radius: 0.65rem;
+  }
+
+  article:nth-child(even) .rc-detail-icon {
+    background: #f4e7e9;
+    color: var(--color-rion-crimson);
+  }
 }

@@ -13,8 +13,8 @@ A Next.js + TypeScript website highlighting the 7th birthday event of **Rion Iba
 ## Tech Stack & Design
 
 - **Framework:** Next.js (App Router) with TypeScript
-- **Styling:** Tailwind CSS v4 + daisyUI (`rion-crimson` photo-matched theme using `#FAF6F0`, `#F1E8DC`, `#D8CBB8`, `#B21D2E`, `#1E1F24`)
-- **Typography:** `Roboto Mono` for highlighted headings/labels and `Roboto` for simple body text
+- **Styling:** Tailwind CSS v4 with warm ivory, muted burgundy, charcoal, and gold accents
+- **Typography:** Lato, served locally through Fontsource
 - **Motion:** Framer Motion + Tailwind CSS transitions (`scroll-smooth`)
 - **Language Standard:** All UI copy follows ASD-STE100 (Simplified Technical English)
 - **Security:** Strict HTTP security headers in `next.config.ts`, input sanitization and path traversal guards in `src/lib/security.ts`, and validated `/api/photos` pagination

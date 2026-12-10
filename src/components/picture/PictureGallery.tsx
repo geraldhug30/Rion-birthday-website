@@ -124,18 +124,18 @@ export function PictureGallery({ initialData }: PictureGalleryProps) {
       <section aria-label="Picture category filters" className="rc-card p-5 sm:p-6">
         <div className="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
           <div className="space-y-1">
-            <h2 className="font-highlight text-lg font-bold text-[#1E1F24]">
+            <h2 className="text-lg font-bold text-rion-charcoal">
               {activeMeta.label} ({total})
             </h2>
-            <p className="text-sm text-[#1E1F24]/85">{activeMeta.description}</p>
+            <p className="text-sm text-rion-muted">{activeMeta.description}</p>
           </div>
 
-          <span className="self-start border border-[#B21D2E] bg-[#B21D2E] px-3.5 py-1.5 font-highlight text-xs font-bold text-white md:self-auto">
+          <span className="self-start border border-rion-crimson bg-rion-crimson px-3.5 py-1.5 text-xs font-bold text-white md:self-auto">
             Showing {photos.length} of {total}
           </span>
         </div>
 
-        <div className="mt-5 flex flex-wrap gap-2.5">
+        <div className="mt-5 flex flex-wrap gap-2.5 border-t border-rion-sand pt-5">
           {FILTER_ORDER.map((filterKey) => {
             const meta = CATEGORY_METADATA[filterKey];
             const count = initialData.counts[filterKey];
@@ -146,19 +146,20 @@ export function PictureGallery({ initialData }: PictureGalleryProps) {
                 key={filterKey}
                 type="button"
                 disabled={isLoading}
+                aria-pressed={isSelected}
                 onClick={() => void fetchCategory(filterKey)}
-                className={`inline-flex items-center gap-2 rounded-full border px-4 py-2 font-highlight text-xs font-semibold transition-all duration-200 sm:text-sm ${
+                className={`inline-flex items-center gap-2 px-4 py-2 text-sm font-bold disabled:opacity-60 ${
                   isSelected
-                    ? "border-[#B21D2E] bg-[#B21D2E] text-white"
-                    : "border-[#D8CBB8] bg-[#FAF6F0] text-[#1E1F24] hover:border-[#1E1F24] hover:bg-[#1E1F24] hover:text-[#FAF6F0]"
+                    ? "rc-btn-primary"
+                    : "rc-btn-secondary"
                 }`}
               >
                 <span>{meta.label}</span>
                 <span
                   className={`rounded-full px-2 py-0.5 text-[11px] font-bold ${
                     isSelected
-                      ? "bg-[#1E1F24] text-white"
-                      : "bg-[#F1E8DC] text-[#1E1F24]"
+                      ? "bg-rion-wine text-white"
+                      : "bg-rion-paper text-rion-wine"
                   }`}
                 >
                   {count}
@@ -172,7 +173,7 @@ export function PictureGallery({ initialData }: PictureGalleryProps) {
       {errorMessage ? (
         <div
           role="alert"
-          className="rc-surface-ivory border-2 border-[#B21D2E] p-4 text-center font-highlight text-sm font-semibold text-[#1E1F24]"
+          className="rc-surface-ivory border-2 border-rion-crimson p-4 text-center text-sm font-bold text-rion-charcoal"
         >
           {errorMessage}
         </div>
@@ -190,7 +191,7 @@ export function PictureGallery({ initialData }: PictureGalleryProps) {
                 type="button"
                 onClick={() => setLightboxIndex(index)}
                 aria-label={`Open ${photo.alt}`}
-                className="relative aspect-[4/3] w-full overflow-hidden rounded-2xl border border-[#D8CBB8] bg-[#FAF6F0] text-left focus:outline-none focus:ring-2 focus:ring-[#B21D2E]"
+                className="relative aspect-[4/3] w-full overflow-hidden rounded-xl border border-rion-sand bg-rion-ivory text-left focus:outline-none focus:ring-2 focus:ring-rion-crimson"
               >
                 <Image
                   src={photo.src}
@@ -198,20 +199,20 @@ export function PictureGallery({ initialData }: PictureGalleryProps) {
                   fill
                   loading={index < 6 ? "eager" : "lazy"}
                   sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 440px"
-                  className="rounded-2xl object-cover transition-transform duration-300 group-hover:scale-105"
+                  className="rounded-xl object-cover transition-transform duration-300 group-hover:scale-105"
                 />
 
-                <span className="absolute bottom-3 right-3 inline-flex items-center gap-1 rounded-full border border-[#D8CBB8] bg-[#FAF6F0]/90 px-3 py-1 font-highlight text-[11px] font-semibold text-[#1E1F24] backdrop-blur-sm">
-                  <Expand className="h-3 w-3" aria-hidden="true" />
+                <span className="absolute bottom-3 right-3 inline-flex items-center gap-1 rounded-full border border-rion-gold bg-rion-paper px-3 py-1 text-xs font-bold text-rion-wine">
+                  <Expand className="h-3.5 w-3.5 text-rion-bronze" aria-hidden="true" />
                   <span>Open</span>
                 </span>
               </button>
 
-              <div className="mt-3 flex items-center justify-between gap-2 px-1">
-                <span className="border border-[#1E1F24] bg-[#1E1F24] px-2.5 py-1 font-highlight text-[11px] font-semibold uppercase text-[#FAF6F0]">
+              <div className="mt-3 flex flex-wrap items-center justify-between gap-2 border-t border-rion-sand px-1 pt-3">
+                <span className="rounded-md bg-rion-linen px-2.5 py-1 text-xs font-bold uppercase text-rion-wine">
                   {CATEGORY_METADATA[photo.category].label}
                 </span>
-                <span className="font-highlight text-xs text-[#1E1F24]/75">
+                <span className="text-xs text-rion-muted">
                   #{index + 1} • {photo.filename}
                 </span>
               </div>
@@ -227,7 +228,7 @@ export function PictureGallery({ initialData }: PictureGalleryProps) {
             type="button"
             disabled={isLoading}
             onClick={() => void handleLoadMore()}
-            className="rc-btn-primary inline-flex items-center gap-2 px-6 py-3 text-sm font-semibold disabled:opacity-60"
+            className="rc-btn-primary inline-flex items-center gap-2 px-6 py-3 text-sm font-bold disabled:opacity-60"
           >
             {isLoading ? (
               <Loader2 className="h-4 w-4 animate-spin" aria-hidden="true" />
@@ -241,7 +242,7 @@ export function PictureGallery({ initialData }: PictureGalleryProps) {
             type="button"
             disabled={isLoading}
             onClick={() => void handleShowAllInCategory()}
-            className="rc-btn-secondary inline-flex items-center gap-2 px-6 py-3 text-sm font-semibold disabled:opacity-60"
+            className="rc-btn-secondary inline-flex items-center gap-2 px-6 py-3 text-sm font-bold disabled:opacity-60"
           >
             <span>Show All {total} Pictures</span>
           </button>

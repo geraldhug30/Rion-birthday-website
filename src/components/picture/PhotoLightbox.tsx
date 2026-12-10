@@ -62,7 +62,7 @@ export function PhotoLightbox({
         initial={prefersReducedMotion ? { opacity: 1 } : { opacity: 0 }}
         animate={{ opacity: 1 }}
         exit={prefersReducedMotion ? { opacity: 1 } : { opacity: 0 }}
-        className="fixed inset-0 z-50 flex items-center justify-center bg-[#1E1F24]/80 p-4 backdrop-blur-sm sm:p-6"
+        className="fixed inset-0 z-50 flex items-center justify-center bg-rion-charcoal/80 p-4 backdrop-blur-sm sm:p-6"
         onClick={onClose}
       >
         <div
@@ -70,12 +70,12 @@ export function PhotoLightbox({
           onClick={(event) => event.stopPropagation()}
         >
           {/* Top toolbar */}
-          <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
+          <div className="mb-4 flex flex-wrap items-center justify-between gap-3 border-b border-rion-sand pb-4">
             <div className="flex flex-wrap items-center gap-2">
-              <span className="border border-[#B21D2E] bg-[#B21D2E] px-3 py-1 font-highlight text-xs font-bold text-white">
+              <span className="border border-rion-crimson bg-rion-crimson px-3 py-1 text-xs font-bold text-white">
                 {categoryLabel}
               </span>
-              <span className="font-highlight text-xs font-semibold text-[#1E1F24] sm:text-sm">
+              <span className="text-xs font-bold text-rion-charcoal sm:text-sm">
                 Picture {activeIndex + 1} of {photos.length}
               </span>
             </div>
@@ -84,7 +84,7 @@ export function PhotoLightbox({
               <a
                 href={activePhoto.src}
                 download={activePhoto.filename}
-                className="rc-btn-secondary inline-flex h-9 items-center gap-1.5 px-4 text-xs font-semibold"
+                className="rc-btn-secondary inline-flex h-9 items-center gap-1.5 px-4 text-xs font-bold"
               >
                 <Download className="h-3.5 w-3.5" aria-hidden="true" />
                 <span>Save Picture</span>
@@ -94,7 +94,7 @@ export function PhotoLightbox({
                 type="button"
                 onClick={onClose}
                 aria-label="Close picture view"
-                className="btn btn-circle btn-sm border border-[#D8CBB8] bg-[#FAF6F0] text-[#1E1F24] hover:border-[#B21D2E] hover:bg-[#B21D2E] hover:text-white"
+                className="rc-btn-icon"
               >
                 <X className="h-4 w-4" aria-hidden="true" />
               </button>
@@ -103,13 +103,13 @@ export function PhotoLightbox({
 
           {/* Image viewport */}
           <div className="rc-surface-ivory relative flex min-h-[300px] flex-1 items-center justify-center p-3 sm:min-h-[460px]">
-            <div className="relative h-[56vh] w-full overflow-hidden rounded-2xl sm:h-[64vh]">
+            <div className="relative h-[56vh] w-full overflow-hidden rounded-xl sm:h-[64vh]">
               <Image
                 src={activePhoto.src}
                 alt={activePhoto.alt}
                 fill
                 sizes="(max-width: 1024px) 92vw, 960px"
-                className="rounded-2xl object-contain"
+                className="rounded-xl object-contain"
               />
             </div>
 
@@ -121,7 +121,7 @@ export function PhotoLightbox({
                     onSelectIndex((activeIndex - 1 + photos.length) % photos.length)
                   }
                   aria-label="Previous picture"
-                  className="btn btn-circle absolute left-4 top-1/2 -translate-y-1/2 border border-[#D8CBB8] bg-[#FAF6F0]/90 text-[#1E1F24] shadow-md hover:border-[#B21D2E] hover:bg-[#B21D2E] hover:text-white"
+                  className="rc-btn-icon absolute left-4 top-1/2 -translate-y-1/2"
                 >
                   <ChevronLeft className="h-5 w-5" aria-hidden="true" />
                 </button>
@@ -130,7 +130,7 @@ export function PhotoLightbox({
                   type="button"
                   onClick={() => onSelectIndex((activeIndex + 1) % photos.length)}
                   aria-label="Next picture"
-                  className="btn btn-circle absolute right-4 top-1/2 -translate-y-1/2 border border-[#D8CBB8] bg-[#FAF6F0]/90 text-[#1E1F24] shadow-md hover:border-[#B21D2E] hover:bg-[#B21D2E] hover:text-white"
+                  className="rc-btn-icon absolute right-4 top-1/2 -translate-y-1/2"
                 >
                   <ChevronRight className="h-5 w-5" aria-hidden="true" />
                 </button>
@@ -139,9 +139,9 @@ export function PhotoLightbox({
           </div>
 
           {/* Caption */}
-          <div className="mt-4 flex flex-wrap items-center justify-between gap-2 px-1">
-            <p className="text-sm text-[#1E1F24]">{activePhoto.caption}</p>
-            <span className="font-highlight text-xs text-[#1E1F24]/75">
+          <div className="mt-4 flex flex-wrap items-center justify-between gap-2 border-t border-rion-sand px-1 pt-4">
+            <p className="text-sm text-rion-charcoal">{activePhoto.caption}</p>
+            <span className="text-xs text-rion-muted">
               {activePhoto.filename}
             </span>
           </div>
